@@ -1,0 +1,27 @@
+.container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    padding: 20px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+.card {
+ background: lightseagreen;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+img {
+  width: 200px;
+  border-radius: 8px;
+}
